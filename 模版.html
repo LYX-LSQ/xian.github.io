@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>菜鸟教程(runoob.com)</title>
+<style>
+* {
+  box-sizing: border-box;
+}
+ 
+body {
+  font-family: Arial;
+  /*padding: 10px;*/
+  background: #f1f1f1;
+}
+ 
+/* 头部标题 */
+.header {
+  padding: 180px;
+  text-align: center;
+  background: white url(xiong.png) no-repeat center;
+}
+ 
+.header h1 {
+  font-size: 50px;
+}
+ 
+/* 导航条 */
+.topnav {
+  overflow: hidden;
+  background-color: #333;
+}
+ 
+/* 导航条链接 */
+.topnav a {
+  float: left;
+  display: block;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 20px 16px;
+  text-decoration: none;
+}
+ a.active{
+  background-color: #4caf50;
+  color: white;
+}
+a:hover:not(.active){
+  background-color: #555;
+  color: white;
+}
+ 
+/* 链接颜色修改 */
+.topnav a:hover {
+  background-color: #4caf50;
+  color: white;
+}
+ /*删除链接下划线*/
+ a.one{
+  text-decoration: none;
+  color: black;
+ }
+/* 创建两列 */
+/* Left column */
+.leftcolumn {   
+  float: left;
+  width: 75%;
+}
+ 
+/* 右侧栏 */
+.rightcolumn {
+  float: left;
+  width: 25%;
+  background-color: #f1f1f1;
+  padding-left: 20px;
+}
+ /*图片格式*/
+ .picture{
+    /*background-color: aqua;*/
+    background-position: left top;
+   /* padding: 15px;*/
+ }
+ /*文本格式*/
+ .text{
+  text-align: left top;
+ }
+
+/* 图像部分 */
+.fakeimg {
+  background-color: #aaa;
+  width: 100%;
+  padding: 20px;
+}
+ 
+/* 文章卡片效果 */
+.card {
+  background-color: white;
+  padding: 20px;
+  margin-top: 20px;
+}
+ 
+/* 列后面清除浮动 */
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+ 
+/* 底部 */
+.footer {
+  padding: 20px;
+  text-align: center;
+  background: #ddd;
+  margin-top: 20px;
+}
+/*字体样式*/
+.font{
+font-family: 'Times New Roman', Times, serif;
+font-size: 14px ;
+}
+  /*段落标题格式*/
+.geshi5{
+    text-align: right;
+    font-size: 12px;
+ }
+.geshi4{
+  text-align: center;
+  font-size: 20px;
+}
+/* 响应式布局 - 屏幕尺寸小于 800px 时，两列布局改为上下布局 */
+@media screen and (max-width: 800px) {
+  .leftcolumn, .rightcolumn {   
+    width: 100%;
+    padding: 0;
+  }
+}
+ 
+/* 响应式布局 -屏幕尺寸小于 400px 时，导航等布局改为上下布局 */
+@media screen and (max-width: 400px) {
+  .topnav a {
+    float: none;
+    width: 100%;
+  }
+}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>我的网页</h1>
+</div>
+
+<div class="topnav">
+  <a class="active" href="#">主页</a>
+  <a href="#">游戏主播</a>
+  <a href="#">音乐主播</a>
+  <a href="#">娱乐主播</a>
+</div>
+
+<div class="row">
+  <div class="leftcolumn">
+    <div class="card">
+      <h2 class="text">简介</h2>
+      <h5>姓名：张三 &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;年龄：25&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;职业：游戏主播</h5>
+      <h5>别名：罪恶的仙人</h5>
+      <h5>介绍</h5>
+        </div>
+    <div class="card">
+      <h2>文章标题</h2>
+      <h5>2019 年 4 月 17日</h5>
+      <div class="fakeimg" style="height:200px;">图片</div>
+      <p>一些文本...</p>
+      
+    </div>
+    <div class="card">
+      <h2>文章标题</h2>
+      <h5>2019 年 4 月 17日</h5>
+      <div class="fakeimg" style="height:200px;">图片</div>
+      <p>一些文本...</p>
+      
+    </div>
+  </div>
+  <div class="rightcolumn">
+    <div class="card">
+      <p class="geshi4"><a class="one" href="http://127.0.0.1:3000/daiam/%E9%87%87%E8%AE%BF%E7%95%8C%E9%9D%A2.html" target="_blank">关于我</a></p>
+      <div class="fakeimg" style="height:100px;">图片</div>
+      <p>关于我的一些信息..</p>
+    </div>
+    <div class="card">
+      <h3>热门文章</h3>
+      <div class="fakeimg"><p>图片</p></div>
+      <div class="fakeimg"><p>图片</p></div>
+      <div class="fakeimg"><p>图片</p></div>
+    </div>
+    <div class="card">
+      <h3>关注我</h3>
+      <p>一些文本...</p>
+    </div>
+  </div>
+</div>
+
+<div class="footer">
+  <h2>底部区域</h2>
+</div>
+
+</body>
+</html>

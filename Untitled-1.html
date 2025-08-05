@@ -1,0 +1,83 @@
+<html>
+ 
+<head>
+<style>
+.container {
+  display: flex;
+}
+ 
+.sidebar {
+  width: 200px;
+  background-color: lightgray;
+}
+ 
+.content {
+  flex: 1;
+  background-color: white;
+}
+ 
+.menu-item {
+  cursor: pointer;
+}
+ 
+.item {
+  display: none;
+}
+ 
+.item.active {
+  display: block;
+}
+ 
+</style>
+ 
+</head>
+<body>
+<div class="container">
+  <div class="sidebar">
+    <ul>
+      <li class="menu-item">栏目1</li>
+      <li class="menu-item">栏目2</li>
+      <li class="menu-item">栏目3</li>
+    </ul>
+  </div>
+  
+  <div class="content">
+    <div class="item" id="item1">内容1</div>
+    <div class="item" id="item2">内容2</div>
+    <div class="item" id="item3">内容3</div>
+  </div>
+   
+  
+<script>
+    const menuItems = document.querySelectorAll('.menu-item');
+    const items = document.querySelectorAll('.item');
+    
+    menuItems.forEach(function(item, index) {
+      item.addEventListener('click', function() {
+        // 移除所有栏目的 active 类
+        menuItems.forEach(function(item) {
+          item.classList.remove('active');
+        });
+        // 移除所有内容区域的 active 类
+        items.forEach(function(item) {
+          item.classList.remove('active');
+        });
+        // 给被点击的栏目添加 active 类
+        item.classList.add('active');
+        // 显示对应的内容区域
+        items[index].classList.add('active');
+      });
+    });
+    
+    
+    </script>
+</body>
+ 
+ 
+</html>
+
+————————————————
+
+                            版权声明：本文为博主原创文章，遵循 CC 4.0 BY-SA 版权协议，转载请附上原文出处链接和本声明。
+                        
+原文链接：https://blog.csdn.net/u012972294/article/details/135078173

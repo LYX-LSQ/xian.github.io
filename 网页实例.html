@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>菜鸟教程(runoob.com)</title>
+<style>
+* {
+  box-sizing: border-box;
+}
+ 
+.pm {
+  width: 100%;
+  height: 60%;
+  background: #000;
+  overflow: hidden;
+}
+ 
+.fade {
+  position: relative;
+  width: 100%;
+  min-height: 60vh;
+  top: -25px;
+  background-image: linear-gradient(0deg, transparent, black 75%);
+  z-index: 1;
+}
+ 
+.star-wars {
+  display: flex;
+  justify-content: center;
+  position: relative;
+  height: 80px;
+  color: #feda4a;
+  font-family: 'Pathway Gothic One', sans-serif;
+  font-size: 100%;
+  font-weight: 600;
+  letter-spacing: 6px;
+  line-height: 150%;
+  perspective: 400px;
+  text-align: justify;
+}
+ 
+.crawl {
+  position: relative;
+  top: 9999px;
+  transform-origin: 50% 100%;
+  animation: crawl 50s linear infinite;
+  
+}
+ 
+.crawl > .title {
+  font-size: 35px;
+  text-align: center;
+}
+ 
+.crawl > .text  p{
+  font-size: 15px;
+  text-align: center;
+}
+.crawl > .text  h3{
+  font-size: 30px;
+  text-align: center;
+}
+/*.crawl > .title h1 {
+  margin: 0 0 100px;
+  text-transform: uppercase;
+}*/
+ 
+@keyframes crawl {
+  0% {
+    top: 0;
+    transform: rotateX(20deg)  translateZ(0);
+  }
+  100% { 
+    top: -6000px;
+    transform: rotateX(25deg) translateZ(-2500px);
+  }
+}
+
+body {
+  font-family: Arial;
+  /*padding: 10px;*/
+  background: #f1f1f1;
+}
+ 
+/* 头部标题 */
+.header {
+  padding: 100px;
+  text-align: center;
+  background: white url(xiong.png) no-repeat center;
+}
+ 
+.header h1 {
+  font-size: 50px;
+}
+ 
+/* 导航条 */
+.topnav {
+  overflow: hidden;
+  background-color: #333;
+}
+ 
+/* 导航条链接 */
+.topnav a {
+  float: left;
+  display: block;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 20px 16px;
+  text-decoration: none;
+}
+ a.active{
+  background-color: #4caf50;
+  color: white;
+}
+a:hover:not(.active){
+  background-color: #555;
+  color: white;
+}
+ 
+/* 链接颜色修改 */
+.topnav a:hover {
+  background-color: #4caf50;
+  color: white;
+}
+ /*删除链接下划线*/
+ a.one{
+  text-decoration: none;
+  color: black;
+ }
+/* 创建两列 */
+/* Left column */
+.leftcolumn {   
+  float: left;
+  width: 100%;
+}
+ 
+ /*文本格式*/
+ .text{
+  text-align: left top;
+ }
+
+ 
+/* 文章卡片效果 */
+.card {
+  background-color: white;
+  padding: 10px;
+  margin-top: 20px;
+}
+ 
+/* 列后面清除浮动 */
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+.card-a {
+  width: 100%;
+  height: 23px;
+  margin-top: 10px;
+  
+}
+.card-a p {
+  font-size: 14px;
+  text-align:center;
+  font-weight: bold;
+}
+
+/*字体样式*/
+.font{
+font-family: 'Times New Roman', Times, serif;
+font-size: 14px ;
+}
+  
+/* 响应式布局 - 屏幕尺寸小于 800px 时，两列布局改为上下布局 */
+@media screen and (max-width: 800px) {
+  .leftcolumn, .rightcolumn {   
+    width: 100%;
+    padding: 0;
+  }
+}
+ 
+/* 响应式布局 -屏幕尺寸小于 400px 时，导航等布局改为上下布局 */
+@media screen and (max-width: 400px) {
+  .topnav a {
+    float: none;
+    width: 100%;
+  }
+}
+a:link{text-decoration: none;color: black;}
+a:hover{text-decoration: none;color: black;}
+a:active{text-decoration: none;color: black;}
+</style>
+</head>
+<body>
+  <div class="topnav">
+    <a class="active" href="#">主页</a>
+    <a href="#">玩过的游戏</a>
+    <a href="http://127.0.0.1:3000/daiam/音乐.html" target="_blank" >唱歌</a>
+    <a href="#">直播周年庆</a>
+    <a href="#">生日祝福</a>
+    <a href="#">直播活动</a>
+  </div>
+
+
+  <div class="pm">
+    <div class="fade"></div>
+      <section class="star-wars">
+        <div class="crawl">
+          <div class="title">
+              <p>CONGRATULATIONS</p>
+              <p>热烈祝贺</p>
+              <p>XIANMOUMOU</p>
+              <p>仙某某</p>
+            <p>❤HAPPY BIRTHDAY❤<br><br>❤生日快乐！❤</p><br>
+          </div>
+          <div class="text">
+            <h3>2017年</h3>
+              <p>6月1日在熊猫TV平台正式首次直播，直播间号1069884，靓号88888</p>
+              <p>June 1 in the Panda TV platform official first live, live room number 1069884, beautiful number 88888</p>
+              <p>翻唱歌曲《千秋月别西楚将》、《我要你》、《好想你》、《当战》、《童话镇》</p>
+              <p>Cover songs "A Thousand Autumn Moons Farewell to the Generals of Western Chu", "I Want You", "I Miss You", "When the Battle is On", "Storybrooke"</p><br><br>
+            <h3>2018年</h3>      
+              <p>荣获小葫芦盛典“年度十大男神”</p>
+              <p>Awarded "Top Ten Men of the Year" at the Zucchini Festival</p>
+              <p>荣获“年度十佳新晋主播”</p>
+              <p>Awarded "Top Ten Rising Anchors of the Year"</p>
+              <p>荣获“熊猫潘达之心”</p>
+              <p>Awarded the " Panda Heart".</p>
+              <p>翻唱歌曲《将军令》、《狐狸精》、《爱即正义ll》、《盗将行》</p>
+              <p>Cover songs "General Order", "Vixen", "Love is Justicel", "Stealing the General"</p><br><br>
+            <h3>2019年</h3>
+              <p>斗鱼TV直播,直播间号88080</p>
+              <p>January 2 in the Douyu TV live, live room number 88080</p>
+              <p>荣幸蝉联“全平台十大男神主播”</p>
+              <p>Awarded the"Top 10 Male Anchors".</p>
+              <p>荣获“PUBG鸡斯卡最佳主播反转奖”，成为百级主播</p>
+              <p>Awarded the "PUBG Chicken Scars Best Anchor Reversal Award" and became a top 100 anchor.</p>
+              <p>翻唱歌曲《夜的第七章》、《说书人》</p>
+              <p>Cover songs "Chapter 7 of the Night" and "The Storyteller</p><br><br>
+            <h3>2020年</h3>
+              <p>荣获粉丝节分区总冠军</p> 
+              <p>Winner of the overall Fan Fest division</p>
+              <p>原唱歌曲发布《仙某某》</p>
+              <p>Original Song Released "Xian Mou Mou</p>
+              <p>翻唱歌曲《思念是一种病》、《罪逍遥》</p>
+              <p>Cover songs "Thinking is a Disease" and "Sin at Large"</p><br><br>
+            <h3>2021年</h3>
+              <p>荣获斗鱼“鱼乐盛典”的全站“年度十大巅峰主播”</p>
+              <p>Awarded the "Top 10 Anchors of the Year" in the "Fish Music Ceremony".</p>
+              <p>原唱歌曲发布：《山河愁》、《一寸房间》、《长安守》、《故梦一朝》</p>
+              <p>Original Songs Released: "Mountains and Rivers of Worry", "An Inch of Room", "Chang'an Shou", "Old Dreams of a Morning"</p><br><br>
+            <h3>2022年</h3>
+              <p>荣获斗鱼yyds主播之夜2021年度“撩人仙音奖”“梦幻合唱奖”</p>
+              <p>Awarded the "Fascinating Fairy Voice Award" and "Fantasy Chorus Award" at the Douyu YYDS Anchor Night 2021.</p>
+              <p>原唱歌曲发布：《年少》</p>
+              <p>Original song release: "The Young</p>
+              <p>翻唱歌曲《以光之名》</p>
+              <p>Cover song "In the Name of Light</p>
+              <p>创建非常互娱直播公会</p>
+              <p>Create a Very Mutual Live Guild</p><br><br>
+            <h3>2023年</h3>
+              <p>荣获斗鱼“鱼乐盛典”分区季军</p>
+              <p>Awarded the third place in the "Fish Music Festival" division of Douyu</p>
+              <p>原唱歌曲发布：《午夜摇摆》、《88080》</p>
+              <p>Original Songs Released: 'Midnight Swing', '88080'</p><br><br>
+            <h3>2024年</h3>
+              <p>荣获斗鱼“鱼乐盛典”的“年度十大至尊”</p>
+              <p>Awarded the "Top 10 of the Year" in the "Fish Music Ceremony" by Douyu.</p>
+              <p>翻唱歌曲《像你这样的朋友》</p>
+              <p>Cover of the song "A Friend Like You</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  
+
+<div class="row">
+  <div class="leftcolumn">
+    <div class="card">
+      <h5>别名：罪恶的仙人</h5>
+    </div>
+  </div>
+</div>
+
+<div class="card-a">
+  <p>@❤仙某某生日快乐！❤</p>
+</div>
+</body>
+</html>
